@@ -1,5 +1,5 @@
 package io.github.bonfimalan.classroom_service.domain;
 
-public enum AccessLevel {
+public enum ClassroomEnrollmentType {
     STUDENT, PROFESSOR
 }
